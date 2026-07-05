@@ -1,0 +1,8 @@
+uvicorn[standard]
+cognee==1.2.2
+structlog
+python-dotenv
+python-multipart
+pydantic-settings
+fastapi-users[sqlalchemy]
+openai>=1.0.0
